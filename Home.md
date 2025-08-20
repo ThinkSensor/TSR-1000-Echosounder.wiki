@@ -1,2 +1,2 @@
-![alt](https://lh4.googleusercontent.com/r-8Ik_VawgH4FgT2IG2xGFgBsDYGP4I7ckyFO_gE3vYpRWQO2F3z-4yg20OtIT1uRIbQKnpsGBGwM4mODtRN6adwuejKfK0SvF6Lx-Zpf7eSkqK2GqtZuaKcQ7iqYtmuyTTY2yAzZL1flxjtz1ezOO-cIkPctiVL6ZSwk3gb2tqNq3St_b5-CQ=w1280)
+TSR-1000 User Manual
 
